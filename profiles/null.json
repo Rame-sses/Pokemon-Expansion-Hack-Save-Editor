@@ -1,0 +1,100 @@
+{
+  "name": "Null",
+  "version": "1.0",
+  "codec": "gen3",
+  "encryption_key_offset": "0xAC",
+  "money_offset": "0x4A8",
+  "coins_offset": "0x4AC",
+  "flags_offset": "0x16D0",
+  "species_mask": "0xFFFF",
+  "box_mon_size": 84,
+  "party_mon_size": 104,
+  "secure_offset": "0x24",
+  "checksum_offset": "0x1E",
+  "level_offset": "0x58",
+  "markings_offset": "0x1D",
+  "nickname_len": 12,
+  "heal_supported": false,
+  "ev_ignored": true,
+  "money_supported": true,
+  "nature": {
+    "source": "subs0",
+    "offset": "0x08",
+    "shift": 21,
+    "mask": "0x1F",
+    "sentinel": 26
+  },
+  "ability": {
+    "source": "subs3",
+    "offset": "0x08",
+    "shift": 29,
+    "mask": "0x3"
+  },
+  "iv_shift": 0,
+  "moves": {
+    "move3_mask": "0xFFFF",
+    "move3_keep": "0x0000"
+  },
+  "bag_pockets": [
+    [
+      "Items",
+      "0x560",
+      40
+    ],
+    [
+      "Medicine",
+      "0x8C0",
+      30
+    ],
+    [
+      "PokeBalls",
+      "0x690",
+      20
+    ],
+    [
+      "Held Items",
+      "0x938",
+      140
+    ],
+    [
+      "Berries",
+      "0x7D0",
+      60
+    ],
+    [
+      "Consumables",
+      "0xB68",
+      40
+    ],
+    [
+      "Niche Items",
+      "0xC08",
+      40
+    ],
+    [
+      "Special",
+      "0x62C",
+      25
+    ],
+    [
+      "TMs & HMs",
+      "0x6E0",
+      60
+    ],
+    [
+      "Key Items",
+      "0x600",
+      11
+    ]
+  ],
+  "names": {
+    "species": "null/species_names.json",
+    "item": "null/item_names.json",
+    "move": "null/move_names.json",
+    "ability": "null/ability_names.json"
+  },
+  "coins_supported": false,
+  "shiny_max": 1,
+  "player_name_offset": 1,
+  "name_offset_auto": true
+}

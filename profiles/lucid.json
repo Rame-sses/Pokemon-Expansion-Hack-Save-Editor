@@ -1,0 +1,84 @@
+{
+  "name": "Lucid",
+  "version": "1.0",
+  "codec": "gen3",
+  "encryption_key_offset": "0xA4",
+  "has_mint": false,
+  "nature_readonly": true,
+  "tera": true,
+  "nature": {
+    "source": "subs1",
+    "offset": "0x04",
+    "shift": 11,
+    "mask": "0x1F"
+  },
+  "ability": {
+    "source": "subs3",
+    "offset": "0x08",
+    "shift": 29,
+    "mask": "0x3"
+  },
+  "iv_shift": 0,
+  "bag_pockets": [
+    [
+      "ITEMS",
+      "0x560",
+      40
+    ],
+    [
+      "MEDICINE",
+      "0x870",
+      34
+    ],
+    [
+      "POKE BALLS",
+      "0x678",
+      16
+    ],
+    [
+      "BATTLE ITEM",
+      "0x8F8",
+      75
+    ],
+    [
+      "BERRIES",
+      "0x7B8",
+      46
+    ],
+    [
+      "POWER-UP",
+      "0xA24",
+      34
+    ],
+    [
+      "TYPE BOOST",
+      "0xAAC",
+      19
+    ],
+    [
+      "GEMS",
+      "0xAF8",
+      18
+    ],
+    [
+      "TM & HMS",
+      "0x6B8",
+      64
+    ],
+    [
+      "KEY ITEMS",
+      "0x600",
+      30
+    ]
+  ],
+  "names": {
+    "species": "lucid/species_names.json",
+    "item": "lucid/item_names.json",
+    "move": "lucid/move_names.json",
+    "ability": "lucid/ability_names.json"
+  },
+  "moves": {
+    "move3_mask": "0x7FF"
+  },
+  "flags_offset": "0x156C"
+}

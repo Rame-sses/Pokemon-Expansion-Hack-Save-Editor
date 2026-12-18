@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.idea/
+.vscode/
+
+# 构建产物
+build/
+dist/
+build32/
+dist32/
+payload.zip
+*.exe
+
+# 个人存档 / ROM（不要提交到公开仓库）
+*.sav
+*.bak
+*.ss1
+*.ss9
+*.gba
+
+# 临时文件
+_tmp/
+_tmp2/
+_tmp3/
+_tmp4/
+_pkgtest/
+_qtest/
+_dbg*.py
+_dbg*.txt
+_debug*.txt
+_shot*.png
+*.log
+__pycache__/
+
+# 第三方/大型资料（本地使用）
+pokeemerald-expansion-expansion-1.7.4/
+离线计算器&图鉴/
+_py32/
+_libs/

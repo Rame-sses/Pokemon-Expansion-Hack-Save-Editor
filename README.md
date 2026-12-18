@@ -6,9 +6,9 @@
 
 | 改版 | BoxMon / PartyMon 大小 | 性格存储 |
 |---|---|---|
-| Lucid 1.2.14 | 80 / 100 | 独立字段（只读）+ 薄荷字段 |
-| Run & Bun 1.07 | 80 / 100 | `hiddenNature`（26 时按 `PID % 25`） |
-| Null 1.0 / 1.2.6 | 84 / 104 | `hiddenNature`（同上） |
+| Lucid | 80 / 100 | 独立字段（只读）+ 薄荷字段 |
+| Run & Bun | 80 / 100 | `hiddenNature`（26 时按 `PID % 25`） |
+| Null | 84 / 104 | `hiddenNature`（同上） |
 
 本仓库是纯源码 + 数据文件，**不包含任何 ROM、存档或打包后的可执行文件**。
 
@@ -105,7 +105,7 @@ csc /target:winexe ... setup_sfx.cs      # 生成单文件启动器（Windows）
 
 A PyQt5 save editor for Gen3 ROM hacks based on **pokeemerald-expansion**:
 
-- **Lucid 1.2.14**, **Run & Bun 1.07**, **Null 1.0 / 1.2.6**
+- **Lucid**, **Run & Bun**, **Null**
 - BoxMon 80 / PartyMon 100 for Lucid and RnB; 84 / 104 for Null
 
 ### Features
